@@ -1,0 +1,52 @@
+body{
+    background-image: url(/IMG/68b71f8f1b8f8d27230f250bfc0e87c1.png);
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.painel{
+    background-color: rgb(137, 63, 160);
+    border: 5px solid;
+    padding: 30px;
+    border-radius: 1cm;
+    box-shadow: 0 0 20px black;
+}
+
+#statusLuz{
+    background-color: rgb(164, 116, 219);
+    color: white;
+    padding: 5px;
+    border: 1px solid;
+    box-shadow: 0 0 10px black;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    transition: 0,3px;
+}
+
+button{
+    background-color: rgb(204, 118, 230);
+    color: white;
+    border: 1px solid gray;
+    padding: 9px;
+    cursor: pointer;
+    margin: 10px;
+    border-radius: 4px;
+}
+
+button:hover{
+    background-color: rgb(164, 116, 219);
+    color: white;
+    border: 1px solid white;
+}
+
+.alertaPerigo{
+    background-color: red !important;
+    box-shadow: 0 0 20px red;
+    color: white !important;
+}

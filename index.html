@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stye.css">
+    <title>Elevador de Carga</title>
+</head>
+<body>
+    
+<div class="painel">
+    <h1>Sesi Elevador</h1>
+    <p>Obs:Máx 300Kg</p>
+
+    <div id="statusLuz">SISTEMA OK</div>
+    <p>Carga atual: <span id="peso-visor">0</span>KG</p>
+    <button onclick="adicionarCarga(100)">Adicionar 100KG</button>
+    <button onclick="limparCarga()">Resetar Sistema</button>
+
+</div>
+
+<script src="/script.js"></script>
+
+</body>
+</html>
